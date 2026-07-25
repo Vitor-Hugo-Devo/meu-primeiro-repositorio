@@ -1,3 +1,3 @@
 # meu-primeiro-projeto
-vitormoraesoliveira123@gmail.com
+Obrigado
 # Meu primeiro commit!
